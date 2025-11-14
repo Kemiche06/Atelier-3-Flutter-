@@ -62,13 +62,6 @@ class MainApp extends StatelessWidget {
                     ),
                   ],
                 ),
-                SizedBox(height: 20),
-                TextButton(
-                  onPressed: () {
-                  print("Tu as cliquer sur le TextButton !");
-                  },
-                 child: Text('Bouton texte'),
-               ),
                  ],
                  ),
                    ),
